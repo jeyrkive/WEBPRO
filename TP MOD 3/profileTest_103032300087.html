@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title> Profile_GaluhAjeng </title>
+  <!-- Sedikit CSS hanya untuk menyusun foto & video agar sejajar seperti di screenshot.
+       Mengatur agar beberapa penulisan tepat berada di bagian tengah sebagai unsur keterbacaan.
+       Tidak mengubah font agar tetap seperti default browser. -->
+  <style>
+    .centertext { text-align: center;}
+    .media { display: flex; gap: 24px; align-items: flex-start; }
+    .media-item { width: 360px; }
+    .media-item h3 {
+        text-align: center;
+        margin: 0 0 8px;
+    }
+    .media-item img { width: 100%; height: auto; background:#ccc; display:block; }
+    .skills { margin-top: 8px; }
+    form label { display: inline-block; width: 60px; }
+    form input { width: 260px; }
+    form textarea { width: 300px; height: 80px; }
+    .links a { margin-right: 6px; }
+  </style>
+</head>
+<body>
+
+  <!-- <div> dipakai untuk membuat section untuk beberapa elemen HTML di dalamnya.
+       Pada kode ini digunakan sebagai blok kontainer umum untuk mengelompokkan judul halaman. -->
+  <div>
+    <h1> Profil Pribadi </h1>
+  </div>
+
+  <!-- <div> sebagai kontainer baris "dua kolom" (foto & video) agar mudah diatur posisinya. -->
+  <div class="media">
+    <!-- <div> ini membungkus bagian Foto Profil agar judul dan gambarnya jadi satu kelompok. -->
+    <div class="media-item">
+      <h3 class="center-text"> Foto Profil </h3>
+      <!-- <img> menampilkan gambar. Dipakai untuk foto profil. -->
+      <img src="profil_ican.jpg" alt="Foto Profil" width="360" height="200" />
+    </div>
+
+    <!-- <div> ini membungkus bagian Video agar judul dan videonya satu kelompok. -->
+    <div class="media-item">
+      <h3 class="center-text"> Video Perkenalan </h3>
+      <!-- <video> menampilkan media bergerak. controls memberi tombol play/pause. -->
+      <video controls width="360" poster="https://via.placeholder.com/360x200.png?text=Video+Perkenalan">
+        <source src="vid_ican.mp4" type="video/mp4" />
+        Browser Anda tidak mendukung video.
+      </video>
+    </div>
+  </div>
+
+  <h2> Tentang Saya </h2>
+    <!-- <div> menampung paragraf deskripsi agar mudah diposisikan/diatur sebagai satu kesatuan bagian. -->
+    <div>
+    <!-- <p> dipakai untuk paragraf teks yang menjelaskan identitas dan fokus si developer. -->
+    <p>Hai, saya Ajeng, seorang AI Engineer dari negara EXOPLANET dengan pengalaman 10+ tahun. 
+        Lagi nge-build robot kucing karena cinta kucing + rasa penasaran yang nggak ada habisnya.</p>
+
+    <!-- Paragraf kedua sebagai sapaan/tujuan halaman agar pengunjung paham tujuan dari website ini. -->
+    <p>Selamat datang di playground ideku! Di sini aku bereksperimen dengan AI, robotika, 
+        dan antarmuka ramah manusia untuk ngetes ide-ide liar tapi berguna.</p>
+    </div>
+
+  <h2> Keterampilan </h2>
+  <!-- <table> untuk data (keterampilan vs tingkat).
+       <tr> baris tabel, <th> header kolom, <td> sel data. -->
+  <table class="skills">
+    <tr>
+      <th>Keterampilan</th>
+      <th>Tingkat</th>
+    </tr>
+    <tr>
+      <td>HTML/CSS</td>
+      <td>Mahir</td>
+    </tr>
+    <tr>
+      <td>JavaScript</td>
+      <td>Menengah</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Pemula</td>
+    </tr>
+  </table>
+
+  <h2> Hubungi Saya </h2>
+  <!-- <form> membungkus kontrol input agar bisa dikirim ke server (action dummy). -->
+  <form action="#" method="post">
+    <!-- <label> mengaitkan teks label dengan kontrol form menggunakan atribut for/id. -->
+    <p>
+      <label for="nama">Nama:</label>
+      <!-- <input> untuk isian baris tunggal (teks). -->
+      <input id="nama" name="nama" type="text" />
+    </p>
+    <p>
+      <label for="email">Email:</label>
+      <!-- <input type="email"> memberi validasi format email. -->
+      <input id="email" name="email" type="email" />
+    </p>
+    <p>
+      <label for="pesan">Pesan:</label><br/>
+      <!-- <textarea> untuk isian multi-baris, biasanya cocok untuk pesan panjang. -->
+      <textarea id="pesan" name="pesan"></textarea>
+    </p>
+    <!-- <button type="submit"> untuk mengirim data form. -->
+    <button type="submit">Kirim Pesan</button>
+  </form>
+
+  <!-- Bagian tautan sosial menggunakan <a> (anchor) untuk navigasi ke situs eksternal. -->
+  <p><strong> Media Sosial: </strong><br/>
+    <span class="links">
+      <a href="https://www.linkedin.com/in/galuh-ajeng-148aa5341" target="_blank" rel="noopener">LinkedIn</a> |
+      <a href="https://github.com/jeyrkive" target="_blank" rel="noopener">GitHub</a> |
+      <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+    </span>
+  </p>
+
+</body>
+</html>
